@@ -1,0 +1,132 @@
+[
+    {
+        "header": "",
+        "items": [
+            {
+                "text": "Dashboard",
+                "icon": "bx bx-home",
+                "available": true,
+                "link": "dashboard"
+            }
+        ]
+    },
+    {
+        "header": "",
+        "items": [
+            {
+                "text": "App Users",
+                "icon": "bx bx-user",
+                "available": true,
+                "link": "user.index"
+            }
+        ]
+    },
+    {
+        "header": "",
+        "items": [
+            {
+                "text": "Subscriptions",
+                "icon": "bx bx-credit-card",
+                "available": true,
+                "link": "subscription-management.index"
+            }
+        ]
+    },
+    {
+        "header": "",
+        "items": [
+            {
+                "text": "Rating And Review",
+                "icon": "bx bx-star",
+                "available": true,
+                "link": "rating.index"
+            }
+        ]
+    },
+    {
+        "header": "",
+        "items": [
+            {
+                "text": "Banners",
+                "icon": "bx bx-image",
+                "available": true,
+                "link": "banner.index"
+            }
+        ]
+    },
+    {
+        "header": "Jobs",
+        "items": [
+            {
+                "text": "Category",
+                "icon": "bx  bx-grid-alt",
+                "available": true,
+                "link": "categories.index"
+            },
+            {
+                "text": "Jobs",
+                "icon": "bx  bx-briefcase",
+                "available": true,
+                "link": "jobs.index"
+            },
+            {
+                "text": "Shortlisted Applicants",
+                "icon": "bx  bx-pin",
+                "available": true,
+                "link": "apply-job.shortlisted-jobs"
+            }
+        ]
+    },
+    {
+        "header": "Settings",
+        "items": [
+            {
+                "text": "Enquiries",
+                "icon": "bx  bx-support",
+                "available": true,
+                "link": "support.index"
+            },
+            {
+                "text": "Profile Settings",
+                "icon": "bx bx-cog",
+                "available": true,
+                "link": "",
+                "submenu": [
+                    {
+                        "text": "Update Profile",
+                        "available": true,
+                        "link": "profile.edit"
+                    }
+                ]
+            },
+            {
+                "text": "App Settings",
+                "icon": "bx bx-cog",
+                "available": true,
+                "link": "",
+                "submenu": [
+                    {
+                        "text": "App Settings",
+                        "available": true,
+                        "link": "app-setting.index"
+                    },
+                    {
+                        "text": "Privacy Policy",
+                        "available": true,
+                        "link": "privacy-policy.index"
+                    },
+                    {
+                        "text": "About Us",
+                        "available": true,
+                        "link": "about-us.index"
+                    },
+                    {
+                        "text": "Terms and Conditions",
+                        "available": true,
+                        "link": "terms-and-conditions.index"
+                    }
+                ]
+            }
+        ]
+    }
+]

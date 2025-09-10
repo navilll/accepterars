@@ -1,0 +1,25 @@
+.attachments {
+    width: 100px !important;
+    height: 100px !important;
+    box-shadow: 1px 5px 9px 0px #00000082;
+    object-fit: contain !important;
+    border-radius: 6px;
+    margin: 5px;
+    ;
+}
+
+.user-image {
+    width: 150px !important;
+    height: 150px !important;
+    box-shadow: 1px 5px 9px 0px #00000082;
+    object-fit: contain !important;
+    border-radius: 6px;
+    margin: 5px;
+    ;
+}
+
+.description-cell {
+    max-width: 400px;
+    white-space: normal;
+    word-break: break-word;
+}
